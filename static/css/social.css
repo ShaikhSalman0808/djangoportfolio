@@ -1,0 +1,88 @@
+/* Social Preview Cards */
+.social-preview-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.social-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+    text-decoration: none;
+    color: var(--text-light);
+    width: 300px;
+}
+
+.social-card i {
+    font-size: 2.5rem;
+    transition: all 0.3s ease;
+}
+
+.social-card.linkedin-card i {
+    color: #0077b5;
+}
+
+.social-card.github-card i {
+    color: #fff;
+}
+
+.social-info {
+    text-align: left;
+}
+
+.social-info h3 {
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+    color: var(--primary-neon);
+}
+
+.social-info p {
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+    opacity: 0.8;
+}
+
+.social-username {
+    font-size: 0.8rem;
+    color: var(--secondary-neon);
+}
+
+.social-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary-neon);
+    box-shadow: 0 10px 20px rgba(0, 255, 157, 0.1);
+}
+
+.social-card:hover i {
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 10px currentColor);
+}
+
+/* Contact Form Success Message */
+.contact-success {
+    background: rgba(0, 255, 157, 0.1);
+    color: var(--primary-neon);
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center;
+    margin-bottom: 20px;
+    display: none;
+}
+
+.contact-success.show {
+    display: block;
+    animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}

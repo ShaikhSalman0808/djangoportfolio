@@ -1,0 +1,357 @@
+{% extends 'portfolio_app/base.html' %}
+{% load static %}
+
+{% block content %}
+<!-- Hero Section with 3D Background -->
+<section id="hero" class="hero-section">
+    <div class="hero-content">
+        <h1 class="neon-text">Salman Shaikh</h1>
+        <h2 class="subtitle">Software Developer | Problem Solver</h2>
+        <p class="tagline">Transforming ideas into efficient solutions</p>
+        <div class="hero-cta">
+            <a href="#contact" class="neon-button">Get in Touch</a>
+            <a href="#projects" class="neon-button outline">View Projects</a>
+        </div>
+    </div>
+    <div id="hero-background"></div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="section glass-morphism">
+    <h2 class="section-title neon-text" data-aos="fade-down">About Me</h2>
+    <div class="about-content" data-aos="fade-up">
+        <p>Aspiring software developer with a focus on building efficient applications and working with databases. 
+        I combine my problem-solving skills, project experience, and programming expertise to create innovative solutions 
+        while continuously learning and growing as a professional.</p>
+        
+        <div class="social-preview-cards">
+            <a href="http://www.linkedin.com/in/salman-shaikh-32077b259" target="_blank" class="social-card linkedin-card" data-aos="flip-left">
+                <i class="fab fa-linkedin"></i>
+                <div class="social-info">
+                    <h3>LinkedIn</h3>
+                    <p>Connect with me professionally</p>
+                    <span class="social-username">@salman-shaikh</span>
+                </div>
+            </a>
+            
+            <a href="https://github.com/ShaikhSalman0808" target="_blank" class="social-card github-card" data-aos="flip-right">
+                <i class="fab fa-github"></i>
+                <div class="social-info">
+                    <h3>GitHub</h3>
+                    <p>Check out my projects</p>
+                    <span class="social-username">@ShaikhSalman0808</span>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="section glass-morphism">
+    <h2 class="section-title neon-text" data-aos="fade-down">Technical Skills</h2>
+    
+    <!-- Languages Section -->
+    <div class="skills-container" data-aos="fade-up">
+        <h3 class="skills-subtitle">Programming Languages</h3>
+        <div class="tech-icons">
+            <div class="tech-item" data-aos="zoom-in" data-aos-delay="100">
+                <i class="devicon-python-plain colored"></i>
+                <span>Python</span>
+            </div>
+            <div class="tech-item" data-aos="zoom-in" data-aos-delay="200">
+                <i class="devicon-cplusplus-plain colored"></i>
+                <span>C++</span>
+            </div>
+            <div class="tech-item" data-aos="zoom-in" data-aos-delay="300">
+                <i class="devicon-c-plain colored"></i>
+                <span>C</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Frameworks & Libraries -->
+    <div class="skills-container" data-aos="fade-up">
+        <h3 class="skills-subtitle">Frameworks & Libraries</h3>
+        <div class="tech-icons">
+            <div class="tech-item" data-aos="zoom-in" data-aos-delay="100">
+                <i class="devicon-react-original colored"></i>
+                <span>React.js</span>
+            </div>
+            <div class="tech-item" data-aos="zoom-in" data-aos-delay="200">
+                <i class="devicon-nextjs-original"></i>
+                <span>Next.js</span>
+            </div>
+            <div class="tech-item" data-aos="zoom-in" data-aos-delay="300">
+                <i class="devicon-tailwindcss-plain colored"></i>
+                <span>Tailwind CSS</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Database & Tools -->
+    <div class="skills-container" data-aos="fade-up">
+        <h3 class="skills-subtitle">Database & Tools</h3>
+        <div class="tech-icons">
+            <div class="tech-item" data-aos="zoom-in" data-aos-delay="100">
+                <i class="devicon-mysql-plain colored"></i>
+                <span>MySQL</span>
+            </div>
+            <div class="tech-item" data-aos="zoom-in" data-aos-delay="200">
+                <i class="devicon-git-plain colored"></i>
+                <span>Git</span>
+            </div>
+            <div class="tech-item" data-aos="zoom-in" data-aos-delay="300">
+                <i class="devicon-github-original"></i>
+                <span>GitHub</span>
+            </div>
+            <div class="tech-item" data-aos="zoom-in" data-aos-delay="400">
+                <i class="devicon-firebase-plain colored"></i>
+                <span>Firebase</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Development Tools -->
+    <div class="skills-container" data-aos="fade-up">
+        <h3 class="skills-subtitle">Development Tools</h3>
+        <div class="tech-icons">
+            <div class="tech-item" data-aos="zoom-in" data-aos-delay="100">
+                <i class="devicon-vscode-plain colored"></i>
+                <span>VS Code</span>
+            </div>
+            <div class="tech-item" data-aos="zoom-in" data-aos-delay="200">
+                <i class="devicon-jupyter-plain colored"></i>
+                <span>Jupyter</span>
+            </div>
+            <div class="tech-item" data-aos="zoom-in" data-aos-delay="300">
+                <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="Arduino" class="custom-icon">
+                <span>Arduino</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Skill Meter -->
+    <div class="skills-container" data-aos="fade-up">
+        <h3 class="skills-subtitle">Proficiency Levels</h3>
+        <div class="skill-meters">
+            <div class="skill-meter" data-aos="width" data-aos-delay="100">
+                <div class="skill-info">
+                    <span>Python Development</span>
+                    <span>90%</span>
+                </div>
+                <div class="meter">
+                    <div class="meter-bar" style="width: 90%"></div>
+                </div>
+            </div>
+            <div class="skill-meter" data-aos="width" data-aos-delay="200">
+                <div class="skill-info">
+                    <span>Database Management</span>
+                    <span>85%</span>
+                </div>
+                <div class="meter">
+                    <div class="meter-bar" style="width: 85%"></div>
+                </div>
+            </div>
+            <div class="skill-meter" data-aos="width" data-aos-delay="300">
+                <div class="skill-info">
+                    <span>Web Development</span>
+                    <span>80%</span>
+                </div>
+                <div class="meter">
+                    <div class="meter-bar" style="width: 80%"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="section glass-morphism">
+    <h2 class="section-title neon-text">Featured Projects</h2>
+    <div class="projects-grid">
+        <div class="project-card">
+            <h3>Stack-Surge</h3>
+            <p class="project-subtitle">Investor StartUp Association Platform</p>
+            <div class="project-tech">Next.js | KindeAuth | Convex | Stripe | Vercel</div>
+            <p class="project-description">
+                An Investor-Startup Association Platform connecting startups with potential investors for funding and collaboration 
+                opportunities. Features user authentication, startup profiles, investor dashboards, proposal submissions, and 
+                communication tools.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>IoT Based Smart Irrigation System</h3>
+            <p class="project-subtitle">Arduino, Sensors, FireBase</p>
+            <p class="project-description">
+                Automated irrigation system using soil moisture and temperature sensors to control water supply based on real-time 
+                data. Reduces water wastage and improves crop yield through remote monitoring via mobile/web app.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Crafted Trip</h3>
+            <p class="project-subtitle">AI-Enhanced Travel Planner</p>
+            <div class="project-tech">React.js | Tailwind CSS | Firebase | Gemini AI API</div>
+            <p class="project-description">
+                Responsive travel planning application with AI features for personalized itineraries. Implemented user 
+                authentication and data storage using Firebase, ensuring secure user data management.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Experience Section -->
+<section id="experience" class="section glass-morphism">
+    <h2 class="section-title neon-text">Professional Experience</h2>
+    <div class="experience-timeline">
+        <div class="experience-item">
+            <h3>Junior Cybersecurity Analyst</h3>
+            <p class="company">Cisco Networking Academy</p>
+            <p class="duration">July 2025 – Aug 2025 | Remote</p>
+            <ul class="experience-details">
+                <li>Evaluated organizational security posture using vulnerability assessment tools</li>
+                <li>Recommended incident management activities for response plans</li>
+                <li>Mitigated network and system security threats</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <h3>Python Programming Trainee</h3>
+            <p class="company">Sumago Infotech Pvt. Ltd.</p>
+            <p class="duration">May 2023 - June 2023 | Remote</p>
+            <ul class="experience-details">
+                <li>Completed structured internship program on core Python concepts</li>
+                <li>Developed basic to intermediate Python scripts and mini-projects</li>
+                <li>Participated in interactive sessions and Q&A discussions</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <h3>Data Science Trainee</h3>
+            <p class="company">Brainovision Solutions Pvt. Ltd</p>
+            <p class="duration">Oct. 2023 – Nov. 2023 | Remote</p>
+            <ul class="experience-details">
+                <li>Gained practical experience with real-world datasets</li>
+                <li>Applied data cleaning, analysis, and visualization techniques</li>
+                <li>Strengthened proficiency in Python and SQL</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- Education Section -->
+<section id="education" class="section glass-morphism">
+    <h2 class="section-title neon-text">Education</h2>
+    <div class="education-timeline">
+        <div class="education-item">
+            <h3>Bachelor of Technology in Computer Engineering</h3>
+            <p class="institution">SVKM's Institute of Technology</p>
+            <p class="duration">Nov. 2022 – Pursuing</p>
+            <p class="grade">CGPA: 7.5</p>
+        </div>
+
+        <div class="education-item">
+            <h3>HSC</h3>
+            <p class="institution">Adarsh Junior College, Dhule</p>
+            <p class="duration">2022</p>
+            <p class="grade">Percentage: 85.67%</p>
+        </div>
+
+        <div class="education-item">
+            <h3>SSC</h3>
+            <p class="institution">Adarsh High School, Dhule</p>
+            <p class="duration">2020</p>
+            <p class="grade">Percentage: 90.80%</p>
+        </div>
+    </div>
+</section>
+
+<!-- Certifications Section -->
+<section id="certifications" class="section glass-morphism">
+    <h2 class="section-title neon-text">Certifications</h2>
+    <div class="certifications-grid">
+        <div class="certification-item">
+            <h3>IIT Bombay (Spoken Tutorial)</h3>
+            <p class="duration">April 2024 - May 2024</p>
+            <ul>
+                <li>Programming in C</li>
+                <li>Programming in C++</li>
+            </ul>
+        </div>
+
+        <div class="certification-item">
+            <h3>Infosys Springboard</h3>
+            <ul>
+                <li>Python Foundation Certification</li>
+                <li>Basics of Python</li>
+                <li>Python Fundamentals using Python (part 1 and 2)</li>
+            </ul>
+        </div>
+
+        <div class="certification-item">
+            <h3>Cisco Networking Academy</h3>
+            <p class="duration">July 2025 – Aug 2025</p>
+            <ul>
+                <li>Introduction to Cybersecurity</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- Achievements Section -->
+<section id="achievements" class="section glass-morphism">
+    <h2 class="section-title neon-text">Achievements</h2>
+    <div class="achievements-list">
+        <div class="achievement-item">
+            <i class="fas fa-trophy achievement-icon"></i>
+            <p>Currently Serving As A Google Student Ambassador</p>
+        </div>
+        <div class="achievement-item">
+            <i class="fas fa-users achievement-icon"></i>
+            <p>Member of ACM Student chapter</p>
+        </div>
+        <div class="achievement-item">
+            <i class="fas fa-medal achievement-icon"></i>
+            <p>Gold Medalist in Jalgaon Zone Collegiate Kabaddi Tournament (November 2023)</p>
+        </div>
+        <div class="achievement-item">
+            <i class="fas fa-award achievement-icon"></i>
+            <p>3rd Rank in Science Day Project Competition And Quiz Competition (April 2023)</p>
+        </div>
+        
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="section glass-morphism">
+    <h2 class="section-title neon-text">Get in Touch</h2>
+    <div class="contact-content">
+        <div class="contact-info">
+            <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <p>+91 8329582703</p>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <p>salmanismail394@gmail.com</p>
+            </div>
+            <div class="contact-item">
+                <i class="fab fa-linkedin"></i>
+                <a href="http://www.linkedin.com/in/salman-shaikh-32077b259" target="_blank">LinkedIn</a>
+            </div>
+            <div class="contact-item">
+                <i class="fab fa-github"></i>
+                <a href="https://github.com/ShaikhSalman0808" target="_blank">GitHub</a>
+            </div>
+        </div>
+        <form class="contact-form glass-morphism" method="POST" action="{% url 'send_email' %}">
+            {% csrf_token %}
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message" required></textarea>
+            <button type="submit" class="neon-button">Send Message</button>
+        </form>
+    </div>
+</section>
+{% endblock %}
